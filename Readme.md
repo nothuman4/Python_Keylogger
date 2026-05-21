@@ -1,5 +1,5 @@
-Your System Should have python installed on your system 
-install pyinput ---> pip install pynput
+Your System Should have python installed .
+on your system install pyinput ---> pip install pynput
 
 Command To Run Script --> python keylogger.py
 
